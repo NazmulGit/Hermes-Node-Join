@@ -33,6 +33,7 @@ Automation: set `HNJ_PASSWORD` in the environment to skip the prompt.
 | 3. Tailscale | checks it | checks it, offers the official install | checks it |
 | 4. Node file | `~/.hermes-node/node.json`: hostname, user, OS, CPU, RAM, disk, IPs | same | same |
 | 5. Tell the hub | sends `node.json` to the hub over Tailscale | same | same |
+| 6. Worker tuning | jobs folder; no system sleep on charger (`pmset -c sleep 0`) | jobs folder; suspend/hibernate masked | jobs folder; Defender excludes Hermes folders + its python (real-time stays ON), scans low-priority max 20% CPU idle-only; long paths on; no sleep/hibernate on AC |
 
 ## Security
 
